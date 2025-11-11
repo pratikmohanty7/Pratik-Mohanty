@@ -1,0 +1,7 @@
+{
+  "name": "PopC Movie Reviews",
+  "description": "A modern, AI-enhanced movie review platform frontend. This application showcases the detailed movie page, including critic scores, user reviews, and an AI-powered summary feature.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
